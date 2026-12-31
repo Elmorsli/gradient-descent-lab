@@ -1,13 +1,15 @@
-# ⛰️ Gradient Descent Lab
+# 📉 Optimization Lab
 
-An interactive Streamlit app that shows how a linear regression model learns with gradient descent.
+An interactive Streamlit app that shows how a linear regression model learns, using gradient descent and Newton's method.
 
 ## Features
 
-- Animated view of the fitted line, the descent path and the error
-- Learning rate comparison
-- Synthetic house-price data or your own CSV
-- Optional standardization, prediction and training history export
+* Animated view of the fitted line, the descent path and the error
+* Gradient descent dashboard with adjustable learning rate and iterations
+* Newton's method dashboard with adjustable step size (α)
+* Newton vs gradient descent cost comparison
+* Synthetic house-price data or your own CSV
+* Optional standardization and price prediction
 
 ## Installation
 
@@ -22,10 +24,13 @@ streamlit run app.py
 ## Project structure
 
 ```
-├── app.py                  # Streamlit interface
+├── app.py                  # Main app (gradient descent)
+├── pages/
+│   └── Methode_Newton.py   # Newton's method dashboard
 ├── src/
 │   ├── data.py             # Synthetic dataset
-│   ├── gradient_descent.py # Algorithm (commented in French)
+│   ├── gradient_descent.py # Gradient descent (commented in French)
+│   ├── newton.py           # Newton's method
 │   ├── training.py         # Cached training and divergence check
 │   └── visualization.py    # Plotly figures
 └── requirements.txt
@@ -33,4 +38,8 @@ streamlit run app.py
 
 ## Demo
 
-https://elmorsli-gradient-lab.streamlit.app
+👉 https://optimization-labo.streamlit.app/
+
+## Authors
+
+Mohammed El Morsli, in collaboration with Omar Amine Mansouri.
